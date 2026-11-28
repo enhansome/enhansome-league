@@ -53,7 +53,7 @@
             "open_issues": 10,
             "owner": "cangzhang",
             "repo": "ChampR",
-            "stars": 1678,
+            "stars": 1677,
             "topics": [
               "league-of-legends",
               "windows-10",
@@ -690,7 +690,7 @@
             "open_issues": 41,
             "owner": "RiotGames",
             "repo": "leaguedirector",
-            "stars": 1028,
+            "stars": 1029,
             "topics": []
           },
           "first_seen": "2026-08-28T19:24:02.461Z"
@@ -970,7 +970,7 @@
             "open_issues": 2,
             "owner": "bryanhitc",
             "repo": "lcu-sharp",
-            "stars": 43,
+            "stars": 42,
             "topics": [
               "league-of-legends",
               "riot-api",
@@ -998,31 +998,6 @@
             "repo": "lcu-api",
             "stars": 22,
             "topics": []
-          },
-          "first_seen": "2026-08-28T19:24:02.461Z"
-        },
-        {
-          "node_type": "item",
-          "title": "league-client-mcp",
-          "description": "Connect Claude Code, Antigravity, Codex, and others to the League Client through MCP and Pengu Loader.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Connect Claude, Antigravity to League Client via MCP & Pengu Loader.",
-            "homepage": null,
-            "id": 1163934350,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-03-27T09:41:16Z",
-            "open_issues": 0,
-            "owner": "rumi-chan",
-            "repo": "league-client-mcp",
-            "stars": 21,
-            "topics": [
-              "league-of-legends",
-              "mcp",
-              "pengu-loader"
-            ]
           },
           "first_seen": "2026-08-28T19:24:02.461Z"
         },
@@ -1062,27 +1037,25 @@
         },
         {
           "node_type": "item",
-          "title": "PoniLCU",
-          "description": "C# Library for interacting with the LCU APIs.",
+          "title": "league-client-mcp",
+          "description": "Connect Claude Code, Antigravity, Codex, and others to the League Client through MCP and Pengu Loader.",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "A league of legends LCU library ",
+            "description": "Connect Claude, Antigravity to League Client via MCP & Pengu Loader.",
             "homepage": null,
-            "id": 380516587,
-            "language": "C#",
+            "id": 1163934350,
+            "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2022-05-30T06:37:56Z",
-            "open_issues": 2,
-            "owner": "Ponita0",
-            "repo": "PoniLCU",
+            "last_commit": "2026-03-27T09:41:16Z",
+            "open_issues": 0,
+            "owner": "rumi-chan",
+            "repo": "league-client-mcp",
             "stars": 20,
             "topics": [
-              "lcu",
-              "lcu-api",
               "league-of-legends",
-              "league-of-legends-api",
-              "leagueoflegends"
+              "mcp",
+              "pengu-loader"
             ]
           },
           "first_seen": "2026-08-28T19:24:02.461Z"
@@ -1109,6 +1082,33 @@
               "lcu-api",
               "league-client",
               "league-client-api"
+            ]
+          },
+          "first_seen": "2026-08-28T19:24:02.461Z"
+        },
+        {
+          "node_type": "item",
+          "title": "PoniLCU",
+          "description": "C# Library for interacting with the LCU APIs.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A league of legends LCU library ",
+            "homepage": null,
+            "id": 380516587,
+            "language": "C#",
+            "license": "MIT",
+            "last_commit": "2022-05-30T06:37:56Z",
+            "open_issues": 2,
+            "owner": "Ponita0",
+            "repo": "PoniLCU",
+            "stars": 19,
+            "topics": [
+              "lcu",
+              "lcu-api",
+              "league-of-legends",
+              "league-of-legends-api",
+              "leagueoflegends"
             ]
           },
           "first_seen": "2026-08-28T19:24:02.461Z"
@@ -1328,7 +1328,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T17:24:40.004Z",
+    "last_updated": "2026-11-28T16:07:07.452Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of apps that work with the League of Legends Client & In-Game API.",
@@ -1340,7 +1340,7 @@
       "open_issues": 13,
       "owner": "CommunityDragon",
       "repo": "awesome-league",
-      "stars": 668,
+      "stars": 669,
       "topics": [
         "awesome",
         "awesome-list",

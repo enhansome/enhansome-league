@@ -25,7 +25,7 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 * [Deceive](https://github.com/molenzwiebel/Deceive) ⭐ 1,760 | 🐛 7 | 🌐 C# | 📅 2026-10-25 - Masks your online status.
 
-* [ChampR](https://github.com/cangzhang/champ-r) ⭐ 1,678 | 🐛 10 | 🌐 Rust | 📅 2026-04-17 - Allows auto generate recommend champion builds and popup runes list and apply on the fly.
+* [ChampR](https://github.com/cangzhang/champ-r) ⭐ 1,677 | 🐛 10 | 🌐 Rust | 📅 2026-04-17 - Allows auto generate recommend champion builds and popup runes list and apply on the fly.
 
 * [Disenchanter](https://github.com/marvinscham/disenchanter) ⭐ 106 | 🐛 5 | 🌐 Go | 📅 2026-11-18 - Mass disenchant loot like champion shards, skin shards, mythic essence and more.
 
@@ -121,7 +121,7 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 ## Content Creation
 
-* [League Director](https://github.com/RiotGames/leaguedirector) ⭐ 1,028 | 🐛 41 | 🌐 Python | 📅 2026-01-08 - Official tool for making advanced League of Legends replays.
+* [League Director](https://github.com/RiotGames/leaguedirector) ⭐ 1,029 | 🐛 41 | 🌐 Python | 📅 2026-01-08 - Official tool for making advanced League of Legends replays.
 
 * [lol-pick-ban-ui](https://github.com/RCVolus/lol-pick-ban-ui) ⭐ 288 | 🐛 24 | 🌐 TypeScript | 📅 2024-02-21 - Web based tournament UI to display champion select picks and bans.
 
@@ -149,13 +149,13 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 * [lcu-api](https://github.com/jjmaldonis/lcu-api) ⭐ 22 | 🐛 4 | 🌐 Python | 📅 2020-05-22 - A Python LCU wrapper.
 
-* [league-client-mcp](https://github.com/rumi-chan/league-client-mcp) ⭐ 21 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-27 - Connect Claude Code, Antigravity, Codex, and others to the League Client through MCP and Pengu Loader.
-
 * [hexgate](https://github.com/cuppachino/hexgate) ⭐ 21 | 🐛 2 | 🌐 TypeScript | 📅 2023-12-06 - A TypeScript LCU wrapper available on NPM.
 
-* [PoniLCU](https://github.com/Ponita0/PoniLCU) ⭐ 20 | 🐛 2 | 🌐 C# | 📅 2022-05-30 - C# Library for interacting with the LCU APIs.
+* [league-client-mcp](https://github.com/rumi-chan/league-client-mcp) ⭐ 20 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-27 - Connect Claude Code, Antigravity, Codex, and others to the League Client through MCP and Pengu Loader.
 
 * [simple-debugger](https://github.com/dragitz/simple-debugger) ⚠️ Archived - Debug client API calls via Fiddler.
+
+* [PoniLCU](https://github.com/Ponita0/PoniLCU) ⭐ 19 | 🐛 2 | 🌐 C# | 📅 2022-05-30 - C# Library for interacting with the LCU APIs.
 
 * [go-lcu](https://github.com/ImOlli/go-lcu) ⭐ 13 | 🐛 0 | 🌐 Go | 📅 2023-10-27 - Go Library to automatically retrieve the port and token of the LCU and wrap it behind a reverse proxy.
 
@@ -181,4 +181,4 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
