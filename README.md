@@ -23,7 +23,7 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 ## Applications
 
-* [Deceive](https://github.com/molenzwiebel/Deceive) ⭐ 1,760 | 🐛 7 | 🌐 C# | 📅 2026-10-25 - Masks your online status.
+* [Deceive](https://github.com/molenzwiebel/Deceive) ⭐ 1,762 | 🐛 7 | 🌐 C# | 📅 2026-10-25 - Masks your online status.
 
 * [ChampR](https://github.com/cangzhang/champ-r) ⭐ 1,677 | 🐛 10 | 🌐 Rust | 📅 2026-04-17 - Allows auto generate recommend champion builds and popup runes list and apply on the fly.
 
@@ -49,7 +49,7 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 * [YasuNO](https://github.com/pseudonym117/YasuNO) ⭐ 44 | 🐛 5 | 🌐 C# | 📅 2022-12-08 - Prevents you from selecting Yasuo in champion select.
 
-* [league\_profile\_tool](https://github.com/l9lenny/league_profile_tool) ⭐ 42 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-09 - Manage your friend list, invites, bio, rank, status, tokens, and more within the client.
+* [league\_profile\_tool](https://github.com/l9lenny/league_profile_tool) ⭐ 43 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-09 - Manage your friend list, invites, bio, rank, status, tokens, and more within the client.
 
 * [Crescendo](https://github.com/molenzwiebel/crescendo) ⭐ 22 | 🐛 0 | 🌐 C# | 📅 2024-02-08 - Allows you to mute the annoying PHOOOOM sound when you accept the game.
 
@@ -141,7 +141,7 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 * [lol-client-java-api](https://github.com/stirante/lol-client-java-api) ⭐ 70 | 🐛 7 | 🌐 Java | 📅 2026-08-13 - Java library for connecting to LCU through API and websocket.
 
-* [lcu-event-viewer](https://github.com/pipe01/lcu-event-viewer) ⭐ 52 | 🐛 2 | 🌐 C# | 📅 2019-01-23 - View and record events that the LCU sends through WebSockets.
+* [lcu-event-viewer](https://github.com/pipe01/lcu-event-viewer) ⭐ 53 | 🐛 2 | 🌐 C# | 📅 2019-01-23 - View and record events that the LCU sends through WebSockets.
 
 * [RitoClient](https://github.com/nomi-san/RitoClient) ⭐ 44 | 🐛 5 | 🌐 C# | 📅 2026-02-17 - Deep dive into your RiotClient.
 
@@ -151,13 +151,13 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 * [hexgate](https://github.com/cuppachino/hexgate) ⭐ 21 | 🐛 2 | 🌐 TypeScript | 📅 2023-12-06 - A TypeScript LCU wrapper available on NPM.
 
+* [PoniLCU](https://github.com/Ponita0/PoniLCU) ⭐ 20 | 🐛 2 | 🌐 C# | 📅 2022-05-30 - C# Library for interacting with the LCU APIs.
+
 * [league-client-mcp](https://github.com/rumi-chan/league-client-mcp) ⭐ 20 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-27 - Connect Claude Code, Antigravity, Codex, and others to the League Client through MCP and Pengu Loader.
 
 * [simple-debugger](https://github.com/dragitz/simple-debugger) ⚠️ Archived - Debug client API calls via Fiddler.
 
-* [PoniLCU](https://github.com/Ponita0/PoniLCU) ⭐ 19 | 🐛 2 | 🌐 C# | 📅 2022-05-30 - C# Library for interacting with the LCU APIs.
-
-* [go-lcu](https://github.com/ImOlli/go-lcu) ⭐ 13 | 🐛 0 | 🌐 Go | 📅 2023-10-27 - Go Library to automatically retrieve the port and token of the LCU and wrap it behind a reverse proxy.
+* [go-lcu](https://github.com/ImOlli/go-lcu) ⭐ 14 | 🐛 0 | 🌐 Go | 📅 2023-10-27 - Go Library to automatically retrieve the port and token of the LCU and wrap it behind a reverse proxy.
 
 * [lcu-events](https://github.com/Sunney-X/lcu-events) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2021-10-24 - Cross-platform NPM Module to handle WebSocket events and make API calls to LCU.
 
@@ -167,7 +167,7 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 * [GlassLCU](https://github.com/pipe01/GlassLCU) ⭐ 8 | 🐛 3 | 🌐 C# | 📅 2022-12-08 - C# .NET library that allows you to communicate with the LCU in a typed and always up-to-date manner.
 
-* [ratRequ3ster](https://github.com/akira-trinity/ratRequ3ster) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-08-19 - Python app to interact with LCU API.
+* [ratRequ3ster](https://github.com/akira-trinity/ratRequ3ster) ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2026-08-19 - Python app to interact with LCU API.
 
 * [Rito](https://github.com/bartekprtc/rito) ⚠️ Archived - C++ set of utility classes for Riot API and LCU API connection.
 
@@ -181,4 +181,4 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

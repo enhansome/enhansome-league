@@ -19,7 +19,7 @@
             "open_issues": 7,
             "owner": "molenzwiebel",
             "repo": "Deceive",
-            "stars": 1760,
+            "stars": 1762,
             "topics": [
               "deceive",
               "friends",
@@ -385,7 +385,7 @@
             "open_issues": 11,
             "owner": "lenny-ts",
             "repo": "league_profile_tool",
-            "stars": 42,
+            "stars": 43,
             "topics": [
               "desktop-app",
               "hextech-ui",
@@ -920,7 +920,7 @@
             "open_issues": 2,
             "owner": "pipe01",
             "repo": "lcu-event-viewer",
-            "stars": 52,
+            "stars": 53,
             "topics": []
           },
           "first_seen": "2026-08-28T19:24:02.461Z"
@@ -970,7 +970,7 @@
             "open_issues": 2,
             "owner": "bryanhitc",
             "repo": "lcu-sharp",
-            "stars": 42,
+            "stars": 43,
             "topics": [
               "league-of-legends",
               "riot-api",
@@ -1037,6 +1037,33 @@
         },
         {
           "node_type": "item",
+          "title": "PoniLCU",
+          "description": "C# Library for interacting with the LCU APIs.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A league of legends LCU library ",
+            "homepage": null,
+            "id": 380516587,
+            "language": "C#",
+            "license": "MIT",
+            "last_commit": "2022-05-30T06:37:56Z",
+            "open_issues": 2,
+            "owner": "Ponita0",
+            "repo": "PoniLCU",
+            "stars": 20,
+            "topics": [
+              "lcu",
+              "lcu-api",
+              "league-of-legends",
+              "league-of-legends-api",
+              "leagueoflegends"
+            ]
+          },
+          "first_seen": "2026-08-28T19:24:02.461Z"
+        },
+        {
+          "node_type": "item",
           "title": "league-client-mcp",
           "description": "Connect Claude Code, Antigravity, Codex, and others to the League Client through MCP and Pengu Loader.",
           "children": [],
@@ -1088,33 +1115,6 @@
         },
         {
           "node_type": "item",
-          "title": "PoniLCU",
-          "description": "C# Library for interacting with the LCU APIs.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A league of legends LCU library ",
-            "homepage": null,
-            "id": 380516587,
-            "language": "C#",
-            "license": "MIT",
-            "last_commit": "2022-05-30T06:37:56Z",
-            "open_issues": 2,
-            "owner": "Ponita0",
-            "repo": "PoniLCU",
-            "stars": 19,
-            "topics": [
-              "lcu",
-              "lcu-api",
-              "league-of-legends",
-              "league-of-legends-api",
-              "leagueoflegends"
-            ]
-          },
-          "first_seen": "2026-08-28T19:24:02.461Z"
-        },
-        {
-          "node_type": "item",
           "title": "go-lcu",
           "description": "Go Library to automatically retrieve the port and token of the LCU and wrap it behind a reverse proxy.",
           "children": [],
@@ -1129,7 +1129,7 @@
             "open_issues": 0,
             "owner": "ImOlli",
             "repo": "go-lcu",
-            "stars": 13,
+            "stars": 14,
             "topics": [
               "api",
               "lcu",
@@ -1247,7 +1247,7 @@
             "open_issues": 0,
             "owner": "0adri3n",
             "repo": "ratRequ3ster",
-            "stars": 7,
+            "stars": 8,
             "topics": [
               "gui",
               "lcu-api",
@@ -1328,7 +1328,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:07:07.452Z",
+    "last_updated": "2026-11-29T16:10:33.222Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of apps that work with the League of Legends Client & In-Game API.",
