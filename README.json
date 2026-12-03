@@ -53,7 +53,7 @@
             "open_issues": 10,
             "owner": "cangzhang",
             "repo": "ChampR",
-            "stars": 1676,
+            "stars": 1678,
             "topics": [
               "league-of-legends",
               "windows-10",
@@ -238,7 +238,7 @@
             "open_issues": 2,
             "owner": "FFFFFFFXXXXXXX",
             "repo": "league_record",
-            "stars": 47,
+            "stars": 48,
             "topics": [
               "league",
               "league-of-legends",
@@ -787,7 +787,7 @@
             "open_issues": 14,
             "owner": "junlarsen",
             "repo": "league-connect",
-            "stars": 165,
+            "stars": 166,
             "topics": [
               "lcu",
               "league",
@@ -846,7 +846,7 @@
             "open_issues": 6,
             "owner": "sousa-andre",
             "repo": "lcu-driver",
-            "stars": 123,
+            "stars": 124,
             "topics": [
               "lcu-api",
               "league-of-legends",
@@ -1017,7 +1017,7 @@
             "open_issues": 2,
             "owner": "cuppachino",
             "repo": "hexgate",
-            "stars": 21,
+            "stars": 22,
             "topics": [
               "esm",
               "hexgate",
@@ -1051,13 +1051,39 @@
             "open_issues": 2,
             "owner": "Ponita0",
             "repo": "PoniLCU",
-            "stars": 20,
+            "stars": 21,
             "topics": [
               "lcu",
               "lcu-api",
               "league-of-legends",
               "league-of-legends-api",
               "leagueoflegends"
+            ]
+          },
+          "first_seen": "2026-08-28T19:24:02.461Z"
+        },
+        {
+          "node_type": "item",
+          "title": "simple-debugger",
+          "description": "Debug client API calls via Fiddler.",
+          "children": [],
+          "repo_info": {
+            "archived": true,
+            "description": "Allow debugging LCU API calls via Fiddler",
+            "homepage": null,
+            "id": 383880443,
+            "language": "C#",
+            "license": null,
+            "last_commit": "2023-05-17T12:59:19Z",
+            "open_issues": 0,
+            "owner": "dragitz",
+            "repo": "simple-debugger",
+            "stars": 20,
+            "topics": [
+              "debugger",
+              "lcu-api",
+              "league-client",
+              "league-client-api"
             ]
           },
           "first_seen": "2026-08-28T19:24:02.461Z"
@@ -1083,32 +1109,6 @@
               "league-of-legends",
               "mcp",
               "pengu-loader"
-            ]
-          },
-          "first_seen": "2026-08-28T19:24:02.461Z"
-        },
-        {
-          "node_type": "item",
-          "title": "simple-debugger",
-          "description": "Debug client API calls via Fiddler.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "Allow debugging LCU API calls via Fiddler",
-            "homepage": null,
-            "id": 383880443,
-            "language": "C#",
-            "license": null,
-            "last_commit": "2023-05-17T12:59:19Z",
-            "open_issues": 0,
-            "owner": "dragitz",
-            "repo": "simple-debugger",
-            "stars": 19,
-            "topics": [
-              "debugger",
-              "lcu-api",
-              "league-client",
-              "league-client-api"
             ]
           },
           "first_seen": "2026-08-28T19:24:02.461Z"
@@ -1328,7 +1328,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:18:17.450Z",
+    "last_updated": "2026-12-03T08:55:38.115Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of apps that work with the League of Legends Client & In-Game API.",
@@ -1340,7 +1340,7 @@
       "open_issues": 13,
       "owner": "CommunityDragon",
       "repo": "awesome-league",
-      "stars": 669,
+      "stars": 670,
       "topics": [
         "awesome",
         "awesome-list",
